@@ -4,7 +4,7 @@ A series of mods for Borderlands 3.
 
 ## Unforgiven-Masher
 
-Lets the **Unforgiven** legendary Jakobs pistol spawn with **Masher** barrel accessory parts, so you can get multi-pellet rolls while keeping the Unforgiven's unique barrel and card effects.
+Lets the **Unforgiven** legendary Jakobs pistol spawn with the **Masher grip** (`Grip_04`, +4 pellets per shot) and Masher barrel accessories, so you can get true Masher rolls while keeping the Unforgiven's unique barrel and card effects.
 
 **File:** `unforgiven-masher/Unforgiven-Masher.bl3hotfix`
 
