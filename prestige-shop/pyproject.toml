@@ -1,0 +1,11 @@
+[project]
+name = "PrestigeShop"
+version = "1.0.0"
+description = "Prestige at any time to reset your level for tokens, then buy permanent upgrades."
+authors = [{ name = "loztdev" }]
+requires-python = ">=3.11"
+
+[tool.sdkmod]
+name = "Prestige Shop"
+mod_type = "Standard"
+supported_games = ["BL3"]

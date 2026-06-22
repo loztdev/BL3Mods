@@ -9,3 +9,13 @@ Lets the **Unforgiven** legendary Jakobs pistol spawn with the **Masher grip** (
 **File:** `unforgiven-masher/Unforgiven-Masher.bl3hotfix`
 
 **How to use:** Load with [OpenHotfixLoader](https://github.com/BLCM/OpenHotfixLoader), [BLCMM](https://github.com/BLCM/BLCMods), or another BL3 hotfix mod manager.
+
+## Prestige Shop
+
+Prestige at any time to reset your character's **level/XP** in exchange for **Prestige Tokens**, then spend them in an in-game **Prestige Shop** on **permanent upgrades** (gun damage, max health, fire rate, movement speed, XP gain). Level reset only — mission/playthrough progress is untouched.
+
+Unlike the hotfix above, a prestige system needs runtime logic, persistent state, and a shop UI, so this is a **PythonSDK mod** rather than a hotfix.
+
+**Folder:** `prestige-shop/`
+
+**How to use:** Requires the [BL3 PythonSDK / oak-mod-manager](https://bl-sdk.github.io/oak-mod-db/). See [`prestige-shop/README.md`](prestige-shop/README.md) for install and setup.
