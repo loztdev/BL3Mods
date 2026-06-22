@@ -1,0 +1,31 @@
+### Name: Piercing-Boomerang
+### Version: 1.0.0
+### Author: Claude
+### Categories: gear-pistol
+###
+### License: Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)
+### License URL: https://creativecommons.org/licenses/by-sa/4.0/
+###
+
+###
+### Turns the Unforgiven into a "boomerang" pistol: every critical hit sends the
+### bullet ricocheting back off the target and seeking the nearest enemy --
+### including the original target -- so the same enemy gets struck again.
+###
+### Borderlands' Jakobs ricochet is the engine's native "hit it, then come back
+### and hit it again" mechanic (it's how King's Call and The Duc work). The
+### Unforgiven is a crit cannon, so the ricochet fires on virtually every shot.
+### With +3 ricochets, a single crit lands the initial hit plus up to three
+### return hits -- comfortably 2x+ the weapon's damage per shot.
+###
+### The Unforgiven keeps its signature huge critical-hit damage: that bonus lives
+### in the unique weapon DataTable and is switched on by the barrel's
+### Att_Weapon_CustomA_PartType=99 flag, which this mod preserves. Damage scaling
+### and the gun's trademark harsh recoil are preserved as well; only the ricochet
+### effect is added on top.
+###
+
+# Add +3 Jakobs ricochets to the Unforgiven's barrel (re-emits the barrel's
+# original stat/gimmick effects and appends the ricochet). Ricochets trigger on
+# critical hits and seek the nearest enemy, including the original target.
+SparkPatchEntry,(1,1,0,),/Game/Gear/Weapons/Pistols/Jakobs/_Shared/_Design/_Unique/Unforgiven/Parts/Part_PS_JAK_Barrel_Unforgiven.Part_PS_JAK_Barrel_Unforgiven,InventoryAttributeEffects,0,,((AttributeToModify=/Game/GameData/Weapons/Att_Weapon_AccuracyImpulse.Att_Weapon_AccuracyImpulse,ModifierType=ScaleSimple,ModifierValue=(BaseValueConstant=3,BaseValueScale=1)),(AttributeToModify=/Game/GameData/Weapons/Att_Weapon_Damage.Att_Weapon_Damage,ModifierType=ScaleSimple,ModifierValue=(BaseValueConstant=0.8,DataTableValue=(DataTable=/Game/Gear/Weapons/_Shared/_Design/GameplayAttributes/_Unique/DataTable_WeaponBalance_Unique_JAK.DataTable_WeaponBalance_Unique_JAK,RowName=PS_Unforgiven,ValueName=DamageScale_2_4F6EF14648BA8F2AE9217DAFEA60EE53),BaseValueScale=1)),(AttributeToModify=/Game/Gear/Weapons/_Shared/_Design/WeaponAttributes/Att_Weapon_CustomA_PartType.Att_Weapon_CustomA_PartType,ModifierType=OverrideBaseValue,ModifierValue=(BaseValueConstant=99,BaseValueScale=1)),(AttributeToModify=/Game/GameData/Weapons/Att_Weapon_SwayZoomScale.Att_Weapon_SwayZoomScale,ModifierType=ScaleSimple,ModifierValue=(BaseValueConstant=1,BaseValueScale=1)),(AttributeToModify=/Game/Gear/Weapons/_Shared/_Design/_Manufacturers/Jakobs/Attributes/Att_JAK_Ricochet.Att_JAK_Ricochet,ModifierType=PreAdd,ModifierValue=(BaseValueConstant=3,BaseValueScale=1)))
